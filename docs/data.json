@@ -1,0 +1,204 @@
+{
+    "dev": [
+        {
+            "created": "2026-12-12 20:32:21.297645",
+            "lfortran_commit_sha": "c9bb792405",
+            "url": "https://lfortran.github.io/wasm_builds/dev/c9bb792405",
+            "version": "0.70.0-2-gc9bb792405"
+        },
+        {
+            "created": "2026-12-12 18:49:19.179539",
+            "lfortran_commit_sha": "3fffd2e03f",
+            "url": "https://lfortran.github.io/wasm_builds/dev/3fffd2e03f",
+            "version": "0.70.0-1-g3fffd2e03f"
+        },
+        {
+            "created": "2026-12-12 08:48:49.337788",
+            "lfortran_commit_sha": "fcdf7f696f",
+            "url": "https://lfortran.github.io/wasm_builds/dev/fcdf7f696f",
+            "version": "0.69.0-1970-gfcdf7f696f"
+        },
+        {
+            "created": "2026-12-12 07:22:13.198297",
+            "lfortran_commit_sha": "14dbc3703d",
+            "url": "https://lfortran.github.io/wasm_builds/dev/14dbc3703d",
+            "version": "0.69.0-1968-g14dbc3703d"
+        },
+        {
+            "created": "2026-12-12 06:44:25.444004",
+            "lfortran_commit_sha": "2dfa1e68ce",
+            "url": "https://lfortran.github.io/wasm_builds/dev/2dfa1e68ce",
+            "version": "0.69.0-1965-g2dfa1e68ce"
+        },
+        {
+            "created": "2026-12-12 04:46:00.546041",
+            "lfortran_commit_sha": "f4ff6ef4e4",
+            "url": "https://lfortran.github.io/wasm_builds/dev/f4ff6ef4e4",
+            "version": "0.69.0-1957-gf4ff6ef4e4"
+        },
+        {
+            "created": "2026-12-12 00:48:59.916353",
+            "lfortran_commit_sha": "075529ef23",
+            "url": "https://lfortran.github.io/wasm_builds/dev/075529ef23",
+            "version": "0.69.0-1955-g075529ef23"
+        },
+        {
+            "created": "2026-12-12 00:06:57.772587",
+            "lfortran_commit_sha": "bbdb5a6ee9",
+            "url": "https://lfortran.github.io/wasm_builds/dev/bbdb5a6ee9",
+            "version": "0.69.0-1954-gbbdb5a6ee9"
+        },
+        {
+            "created": "2026-12-11 22:17:27.127989",
+            "lfortran_commit_sha": "97c479de6f",
+            "url": "https://lfortran.github.io/wasm_builds/dev/97c479de6f",
+            "version": "0.69.0-1942-g97c479de6f"
+        },
+        {
+            "created": "2026-12-11 21:19:57.430111",
+            "lfortran_commit_sha": "9a0c211375",
+            "url": "https://lfortran.github.io/wasm_builds/dev/9a0c211375",
+            "version": "0.69.0-1940-g9a0c211375"
+        }
+    ],
+    "release": [
+        {
+            "created": "2026-12-12 16:41:30.553703",
+            "lfortran_commit_sha": "fcdf7f696f",
+            "url": "https://lfortran.github.io/wasm_builds/release/fcdf7f696f",
+            "version": "0.70.0"
+        },
+        {
+            "created": "2026-11-10 14:05:17.772227",
+            "lfortran_commit_sha": "89b63f940a",
+            "url": "https://lfortran.github.io/wasm_builds/release/89b63f940a",
+            "version": "0.69.0"
+        },
+        {
+            "created": "2026-10-25 07:52:37.641417",
+            "lfortran_commit_sha": "c42c2506ec",
+            "url": "https://lfortran.github.io/wasm_builds/release/c42c2506ec",
+            "version": "0.68.0"
+        },
+        {
+            "created": "2026-10-07 01:15:32.257254",
+            "lfortran_commit_sha": "41098e8f1",
+            "url": "https://lfortran.github.io/wasm_builds/release/41098e8f1",
+            "version": "0.67.0"
+        },
+        {
+            "created": "2026-09-14 00:41:26.979388",
+            "lfortran_commit_sha": "569035a33",
+            "url": "https://lfortran.github.io/wasm_builds/release/569035a33",
+            "version": "0.66.0"
+        },
+        {
+            "created": "2026-08-27 21:14:47.719536",
+            "lfortran_commit_sha": "f1430822f",
+            "url": "https://lfortran.github.io/wasm_builds/release/f1430822f",
+            "version": "0.65.0"
+        },
+        {
+            "created": "2026-07-18 04:20:32.516547",
+            "lfortran_commit_sha": "abf1f5343",
+            "url": "https://lfortran.github.io/wasm_builds/release/abf1f5343",
+            "version": "0.64.0"
+        },
+        {
+            "created": "2026-04-22 22:28:22.748302",
+            "lfortran_commit_sha": "8f4dab985",
+            "url": "https://lfortran.github.io/wasm_builds/release/8f4dab985",
+            "version": "0.63.0"
+        },
+        {
+            "created": "2026-04-11 18:56:09.501772",
+            "lfortran_commit_sha": "b84f57bb4",
+            "url": "https://lfortran.github.io/wasm_builds/release/b84f57bb4",
+            "version": "0.62.0"
+        },
+        {
+            "created": "2026-03-10 14:24:30.878665",
+            "lfortran_commit_sha": "0a46e7da3",
+            "url": "https://lfortran.github.io/wasm_builds/release/0a46e7da3",
+            "version": "0.61.0"
+        },
+        {
+            "created": "2026-02-07 06:54:05.233252",
+            "lfortran_commit_sha": "2f734343f",
+            "url": "https://lfortran.github.io/wasm_builds/release/2f734343f",
+            "version": "0.60.0"
+        },
+        {
+            "created": "2026-01-14 05:04:14.835419",
+            "lfortran_commit_sha": "e8c53fddf",
+            "url": "https://lfortran.github.io/wasm_builds/release/e8c53fddf",
+            "version": "0.59.0"
+        },
+        {
+            "created": "2025-11-20 03:53:42.336470",
+            "lfortran_commit_sha": "2ddb58781",
+            "url": "https://lfortran.github.io/wasm_builds/release/2ddb58781",
+            "version": "0.58.0-67-g2ddb58781"
+        },
+        {
+            "created": "2025-11-19 17:53:57.750208",
+            "lfortran_commit_sha": "be0051448",
+            "url": "https://lfortran.github.io/wasm_builds/release/be0051448",
+            "version": "0.58.0-66-gbe0051448"
+        },
+        {
+            "created": "2025-11-18 22:32:50.568225",
+            "lfortran_commit_sha": "84989e015",
+            "url": "https://lfortran.github.io/wasm_builds/release/84989e015",
+            "version": "0.58.0-63-g84989e015"
+        },
+        {
+            "created": "2025-11-18 16:58:32.058307",
+            "lfortran_commit_sha": "660d840d0",
+            "url": "https://lfortran.github.io/wasm_builds/release/660d840d0",
+            "version": "0.58.0-62-g660d840d0"
+        },
+        {
+            "created": "2025-11-18 16:09:52.232423",
+            "lfortran_commit_sha": "ecf38d321",
+            "url": "https://lfortran.github.io/wasm_builds/release/ecf38d321",
+            "version": "0.58.0-59-gecf38d321"
+        },
+        {
+            "created": "2025-11-18 15:10:46.429274",
+            "lfortran_commit_sha": "36df24d1f",
+            "url": "https://lfortran.github.io/wasm_builds/release/36df24d1f",
+            "version": "0.58.0-54-g36df24d1f"
+        },
+        {
+            "created": "2025-11-17 20:19:50.041400",
+            "lfortran_commit_sha": "6215e324b",
+            "url": "https://lfortran.github.io/wasm_builds/release/6215e324b",
+            "version": "0.58.0-49-g6215e324b"
+        },
+        {
+            "created": "2025-11-17 20:10:48.882885",
+            "lfortran_commit_sha": "0042f22bb",
+            "url": "https://lfortran.github.io/wasm_builds/release/0042f22bb",
+            "version": "0.58.0-47-g0042f22bb"
+        },
+        {
+            "created": "2025-11-17 06:57:26.831224",
+            "lfortran_commit_sha": "b14bdee77",
+            "url": "https://lfortran.github.io/wasm_builds/release/b14bdee77",
+            "version": "0.58.0-45-gb14bdee77"
+        },
+        {
+            "created": "2025-11-17 02:29:29.511406",
+            "lfortran_commit_sha": "560e53321",
+            "url": "https://lfortran.github.io/wasm_builds/release/560e53321",
+            "version": "0.58.0-43-g560e53321"
+        },
+        {
+            "created": "2025-05-05 23:17:29.546126",
+            "lfortran_commit_sha": "b5e05bd3a",
+            "url": "https://lfortran.github.io/wasm_builds/release/b5e05bd3a",
+            "version": "0.52.0"
+        }
+    ]
+}
